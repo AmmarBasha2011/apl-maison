@@ -1,0 +1,20 @@
+{
+  "name": "maison",
+  "package": "maison",
+  "version": "1.0.0",
+  "title": "مكتبة maison — مكتبة maison للغة APL للغة APL",
+  "description": "مكتبة maison للغة APL. كلمات عربية للغة APL تلف حزمة maison.",
+  "entry": "maison_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "maison"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "maison"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-maison"
+}
